@@ -1,0 +1,29 @@
+[project]
+name = "code-snippets"
+version = "0.1.0"
+description = "A collection of reusable Python code snippets for data visualization and messaging integrations"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "tomlupo" }
+]
+keywords = ["plotly", "telegram", "visualization", "utilities"]
+
+dependencies = [
+    "plotly>=5.18.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "requests>=2.31.0",
+    "tabulate>=0.9.0",
+]
+
+[project.urls]
+Repository = "https://github.com/tomlupo/code-snippets"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
